@@ -1,0 +1,15 @@
+"outcome","group","eligible","missing"
+"VPCS42","levothyroxine",3379,12
+"VPCS42","comparators",32471,124
+"VMCS42","levothyroxine",3379,11
+"VMCS42","comparators",32471,149
+"low_energy","levothyroxine",3379,141
+"low_energy","comparators",32471,868
+"fair_poor","levothyroxine",3379,126
+"fair_poor","comparators",32471,986
+"phq2_pos","levothyroxine",3379,139
+"phq2_pos","comparators",32471,1110
+"k6_serious","levothyroxine",3379,141
+"k6_serious","comparators",32471,1145
+"any covariate (expenditure sample)","levothyroxine",4360,94
+"any covariate (expenditure sample)","comparators",49814,1698

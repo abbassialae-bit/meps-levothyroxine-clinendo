@@ -1,0 +1,15 @@
+"covariate","missing_users","missing_comparators"
+"AGELAST",0,0
+"female",0,0
+"RACETHX",0,0
+"POVCAT",0,0
+"INSCOV",0,0
+"HIBPDX",3,451
+"CHDDX",2,437
+"STRKDX",2,421
+"CANCERDX",3,431
+"DIABDX_M18",4,119
+"ARTHDX",3,430
+"ASTHDX",2,117
+"smoker",81,1120
+"inactive",90,1284

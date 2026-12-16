@@ -1,0 +1,4 @@
+"year","pce_health_AHRQ","cpi_medical_AHRQ","pce_pharmaceutical_FRED","pce_dental_FRED","source"
+2021,107.572,525.276,100.199,110.587,"AHRQ MEPS price index page, Table 3; FRED series DPNPRG3A086NBEA and DDENRG3A086NBEA (last updated 2026-09-30), accessed 2026-12-16"
+2022,110.24,546.554,102.824,115.045,"AHRQ MEPS price index page, Table 3; FRED series DPNPRG3A086NBEA and DDENRG3A086NBEA (last updated 2026-09-30), accessed 2026-12-16"
+2023,113.12,549.084,106.494,121.533,"AHRQ MEPS price index page, Table 3; FRED series DPNPRG3A086NBEA and DDENRG3A086NBEA (last updated 2026-09-30), accessed 2026-12-16"
